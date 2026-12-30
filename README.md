@@ -40,4 +40,8 @@ If you find this project useful, you can support its further development:
 
 ---
 
-*Created with a passion for education and clean code by **Kajotte Studio**.*
+<div align="center">
+  <sub>Created with a passion for education and clean code by:
+  <br />
+  © Kajotte Studio.</sub>
+</div>
